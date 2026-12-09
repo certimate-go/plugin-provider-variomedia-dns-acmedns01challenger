@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "variomedia-dns",
+  "category": "apply",
+  "schema": {
+    "columns": [
+      {
+        "name": "httpTimeout",
+        "valueType": "number",
+        "labelKey": "plugin.variomedia-dns.config.httpTimeout"
+      }
+    ]
+  }
+}

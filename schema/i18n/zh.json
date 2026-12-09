@@ -1,0 +1,6 @@
+{
+  "plugin.variomedia-dns.name": "Variomedia",
+  "plugin.variomedia-dns.description": "通过 Variomedia 完成 ACME DNS-01 验证。",
+  "plugin.variomedia-dns.access.apiToken": "API 令牌",
+  "plugin.variomedia-dns.config.httpTimeout": "HTTP 超时"
+}

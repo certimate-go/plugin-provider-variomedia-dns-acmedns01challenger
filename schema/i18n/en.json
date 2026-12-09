@@ -1,0 +1,6 @@
+{
+  "plugin.variomedia-dns.name": "Variomedia",
+  "plugin.variomedia-dns.description": "ACME DNS-01 via Variomedia.",
+  "plugin.variomedia-dns.access.apiToken": "API token",
+  "plugin.variomedia-dns.config.httpTimeout": "API request timeout in seconds"
+}

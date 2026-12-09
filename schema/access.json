@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "variomedia-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "apiToken",
+        "valueType": "secret",
+        "labelKey": "plugin.variomedia-dns.access.apiToken",
+        "secret": true,
+        "required": true
+      }
+    ]
+  }
+}
